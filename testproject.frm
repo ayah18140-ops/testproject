@@ -70,7 +70,7 @@ Attribute VB_PredeclaredId = True
 Attribute VB_Exposed = False
 
 Private Sub Command1_Click()
-    MsgBox "Button clicked!"
+    MsgBox "Button checked!"
 End Sub
 
 
